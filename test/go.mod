@@ -6,7 +6,7 @@ require (
 	github.com/distribution/reference v0.6.0
 	github.com/fluxcd/cli-utils v1.5.0
 	github.com/go-logr/logr v1.4.4
-	helm.sh/helm/v4 v4.3.2
+	helm.sh/helm/v4 v4.3.3
 	k8s.io/api v0.37.4
 	k8s.io/apiextensions-apiserver v0.37.4
 	k8s.io/apimachinery v0.37.4
